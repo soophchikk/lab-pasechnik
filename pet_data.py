@@ -46,3 +46,18 @@ def average(levels):
 
 def actions_upper(actions):
     return [a.upper() for a in actions]
+
+def attention_list(hunger, mood, energy):
+    characteristics = [["hunger", hunger], ["mood", mood], ["energy", energy]]
+    result = [characteristic for characteristic, value in characteristics if value < 30 and value >= 0]
+    return result
+
+def avilable_actions(energy):
+    actions = ["feed", "play", "sleep"]
+    result = [action for action in actions if (action != "sleep" or energy < 30)]
+    return result
+
+def status_messege(name, age, hunger, mood, energy):
+    messages = [f"Имя: {name}", f"Возраст: {age}", f"Голод: {hunger}",  f"Настроение: {mood}", f"Энергия: {energy}" ]
+    result = [message for message in messages]
+    return result
