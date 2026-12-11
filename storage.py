@@ -1,4 +1,3 @@
-
 import json
 
 def save_pet(filename, name, age, hunger, mood, energy):

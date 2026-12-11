@@ -31,6 +31,8 @@ def show_help():
     print("sleep - уложить питомца спать")
     print("status - показать статус питомца")
     print("rename - переименовать питомца")
+    print("save - сохранить состояние питомца")
+    print("load - загрузить состояние питомца")
     print("exit - выйти из игры")
 
 def hight_actions(levels, threshold):

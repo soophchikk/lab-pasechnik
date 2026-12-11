@@ -1,6 +1,8 @@
 import random
 random.seed(42)
 
+import storage
+
 from pet_data import *
 
 print("===Тамагочи===")
@@ -78,6 +80,24 @@ while True:
 
     elif command == "help":
         show_help()
+
+    elif command == "save":
+        storage.save_pet("pet_data.json", name, age, hunger, mood, energy)
+        print("Данные питомца сохранены!")
+
+    elif command == "load":
+        try:
+            data = storage.load_pet("pet_data.json")
+            name = data["name"]
+            age = data["age"]
+            hunger = data["hunger"]
+            mood = data["mood"]
+            energy = data["energy"]
+            print("Данные питомца загружены!")
+        except FileNotFoundError:
+            print("Файл с данными питомца не найден!")
+        except ValueError as error:
+            print("Ошибка при загрузке данных питомца:", error)
 
     elif command == "exit":
         print("Игра завершена!")
