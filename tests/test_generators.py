@@ -32,4 +32,4 @@ def test_available_actions(energy, expected):
 
 def test_status_messages():
     result = pet_data.status_messages("Крип", 3, 70, 80, 45)
-    assert result == ["Имя: Крип", "Возраст: 3", "Сытость: 70", "Настроение: 80", "Энергия: 45"]
+    assert result == ["Имя: Крип", "Возраст: 3", "Голод: 70", "Настроение: 80", "Энергия: 45"]

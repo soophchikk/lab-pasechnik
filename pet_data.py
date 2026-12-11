@@ -54,12 +54,12 @@ def attention_list(hunger, mood, energy):
     result = [characteristic for characteristic, value in characteristics if value < 30 and value >= 0]
     return result
 
-def avilable_actions(energy):
+def available_actions(energy):
     actions = ["feed", "play", "sleep"]
     result = [action for action in actions if (action != "sleep" or energy < 30)]
     return result
 
-def status_messege(name, age, hunger, mood, energy):
+def status_messages(name, age, hunger, mood, energy):
     messages = [f"Имя: {name}", f"Возраст: {age}", f"Голод: {hunger}",  f"Настроение: {mood}", f"Энергия: {energy}" ]
     result = [message for message in messages]
     return result
