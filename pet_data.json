@@ -1,7 +1,7 @@
 {
-    "name": " Крип",
+    "name": " Pip",
     "age": 1,
-    "hunger": 40,
-    "mood": 80,
-    "energy": 40
+    "hunger": 60,
+    "mood": 50,
+    "energy": 80
 }
